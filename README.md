@@ -1,4 +1,4 @@
 ### Hi there 👋
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=khoren93&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khoren93&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=khoren93&count_private=true&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=khoren93&layout=compact)](https://github.com/stats-organization/github-stats-extended)
